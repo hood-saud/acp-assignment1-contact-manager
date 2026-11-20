@@ -1,0 +1,8 @@
+/config/database.php
+/.env
+*.log
+*.zip
+*.bundle
+.DS_Store
+/docs/evidence/*
+!/docs/evidence/.gitkeep
