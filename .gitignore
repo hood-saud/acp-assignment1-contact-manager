@@ -4,5 +4,4 @@
 *.zip
 *.bundle
 .DS_Store
-/docs/evidence/*
-!/docs/evidence/.gitkeep
+__pycache__/
