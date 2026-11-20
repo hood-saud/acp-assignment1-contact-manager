@@ -1,0 +1,10 @@
+Options -Indexes
+DirectoryIndex index.php
+
+RewriteEngine On
+RewriteRule (^|/)\. - [F,L]
+RewriteRule ^(?:config|core|models|controllers|views|database|scripts|docs|tests)(?:/|$) - [F,L,NC]
+
+<FilesMatch "(?i)(\.(md|sql|log|bundle|zip|json|ya?ml)$|^router\.php$)">
+    Require all denied
+</FilesMatch>
