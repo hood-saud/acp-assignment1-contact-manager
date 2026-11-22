@@ -2,7 +2,7 @@
 
 
 
-Student: HOUD SAUD ALSHAMMRI  
+Student: HOUD SAUD ALSHAMMRI
 
 Student ID: 202206724
 
@@ -24,11 +24,11 @@ application and personally performed the documented manual tests.
 
 
 
-- 21 November 2026: Login, contact CRUD, logout and redirection
+* 21 November 2026: Login, contact CRUD, logout and redirection
 
 &#x20; of logged-out visitors from the create page — PASS.
 
-- 22 November 2026: Direct requests to database/schema.sql and
+* 22 November 2026: Direct requests to database/schema.sql and
 
 &#x20; docs/INTEGRITY.md both returned HTTP 403 — PASS.
 
@@ -54,13 +54,13 @@ shared source code with classmates or used another student's code.
 
 
 
-Reviewed Git commit: ____________________
+Reviewed Git commit: \_\_\_\_\_\_\_\_\_819ce67\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-Student signature: ____________________
+Student signature: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-Actual date signed: ____________________
+Actual date signed: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

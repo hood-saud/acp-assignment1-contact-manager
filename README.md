@@ -294,9 +294,9 @@ Student: HOUD SAUD ALSHAMMRI
 
 Student ID: 202206724  
 
-Signature: ____________________  
+Signature: __________HOUD__________  
 
-Actual date signed: ____________________
+Actual date signed: ___________22/11/1026_________
 
 
 
@@ -326,7 +326,9 @@ The detailed declaration is in `docs/INTEGRITY.md`.
 
 
 
-Submit the repository URL and a ZIP containing the project,
+Submit 
+
+the repository URL and a ZIP containing the project,
 
 SQL script, README and completed integrity declaration.
 
